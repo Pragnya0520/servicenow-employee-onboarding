@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="DELETE">
+        <inactive>false</inactive>
+        <order>300</order>
+        <published_ref/>
+        <question display_value="Copy of Needs a laptop?">07423c7f0ff01750fef46ac530d1b25c</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 11:27:32</sys_created_on>
+        <sys_id>d342bcbf0ff01750fef46ac530d1b2d6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Finance</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_2254716_employ_0">c26b7ba30f7cd350fef46ac530d1b2f8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">c26b7ba30f7cd350fef46ac530d1b2f8</sys_scope>
+        <sys_update_name>question_choice_d342bcbf0ff01750fef46ac530d1b2d6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 11:27:32</sys_updated_on>
+        <text>Finance</text>
+        <value>finance</value>
+    </question_choice>
+    <fx_price action="DELETE" query="id=d342bcbf0ff01750fef46ac530d1b2d6"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Employee Onboarding">c26b7ba30f7cd350fef46ac530d1b2f8</application>
+        <file_path/>
+        <instance_id>300f82cfeb1ffa18e483f459bad0cdc9</instance_id>
+        <instance_name>dev365436</instance_name>
+        <merge_base/>
+        <name>question_choice_d342bcbf0ff01750fef46ac530d1b2d6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice"><question_choice action="INSERT_OR_UPDATE"><inactive>false</inactive><order>300</order><published_ref/><question display_value="Copy of Needs a laptop?">07423c7f0ff01750fef46ac530d1b25c</question><sys_class_name>question_choice</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-03 11:27:32</sys_created_on><sys_id>d342bcbf0ff01750fef46ac530d1b2d6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Finance</sys_name><sys_package display_value="Employee Onboarding" source="x_2254716_employ_0">c26b7ba30f7cd350fef46ac530d1b2f8</sys_package><sys_policy/><sys_scope display_value="Employee Onboarding">c26b7ba30f7cd350fef46ac530d1b2f8</sys_scope><sys_update_name>question_choice_d342bcbf0ff01750fef46ac530d1b2d6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-03 11:27:32</sys_updated_on><text>Finance</text><value>finance</value></question_choice><fx_price action="delete_multiple" query="id=d342bcbf0ff01750fef46ac530d1b2d6"/></record_update>]]></payload>
+        <payload_hash>-1190543327</payload_hash>
+        <record_name>Finance</record_name>
+        <reverted_from/>
+        <source>c613847b0fb8d350fef46ac530d1b243</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 11:27:32</sys_created_on>
+        <sys_id>5f42bcbf0ff01750fef46ac530d1b2f9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a23ba8ddd80000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 11:27:32</sys_updated_on>
+        <type>Question Choice</type>
+        <update_guid>1f42bcbfc3f0175008713f1771f2e0f8</update_guid>
+        <update_guid_history>1f42bcbfc3f0175008713f1771f2e0f8:-1190543327</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Finance">94c3f8730f341750fef46ac530d1b256</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 11:33:53</sys_created_on>
+        <sys_db_object display_value="" name="question_choice">question_choice</sys_db_object>
+        <sys_id>5ebb8e55124b4802a17ee40584e74f81</sys_id>
+        <sys_metadata>d342bcbf0ff01750fef46ac530d1b2d6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Finance</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_2254716_employ_0">c26b7ba30f7cd350fef46ac530d1b2f8</sys_package>
+        <sys_parent display_value="Laptop type">07423c7f0ff01750fef46ac530d1b25c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">c26b7ba30f7cd350fef46ac530d1b2f8</sys_scope>
+        <sys_scope_delete display_value="">5b6c9ae903db44c488d0ce909f5e3d10</sys_scope_delete>
+        <sys_update_name>question_choice_d342bcbf0ff01750fef46ac530d1b2d6</sys_update_name>
+        <sys_update_version display_value="question_choice_d342bcbf0ff01750fef46ac530d1b2d6">5f42bcbf0ff01750fef46ac530d1b2f9</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 11:33:53</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
