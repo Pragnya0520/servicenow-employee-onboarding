@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Can submit new employee onboarding requests and view the status of requests they have raised.</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>4qqDnj23Q22UW+VFFX+NurUYXJXOTFHtoKJzJwjarAg=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_2254716_employ_0.user</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>user</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-03 07:27:42</sys_created_on>
+        <sys_id>de6bbba30f7cd350fef46ac530d1b24d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2254716_employ_0.user</sys_name>
+        <sys_package display_value="Employee Onboarding" source="x_2254716_employ_0">c26b7ba30f7cd350fef46ac530d1b2f8</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Employee Onboarding">c26b7ba30f7cd350fef46ac530d1b2f8</sys_scope>
+        <sys_update_name>sys_user_role_de6bbba30f7cd350fef46ac530d1b24d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-03 07:27:42</sys_updated_on>
+    </sys_user_role>
+</record_update>
