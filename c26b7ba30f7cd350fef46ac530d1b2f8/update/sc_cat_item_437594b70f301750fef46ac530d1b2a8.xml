@@ -9,13 +9,13 @@
         <checked_out/>
         <cost>0</cost>
         <custom_cart/>
-        <delivery_plan display_value="DEFAULT">523da512c611228900811a37c97c2014</delivery_plan>
+        <delivery_plan/>
         <delivery_plan_script/>
         <delivery_time>1970-01-03 00:00:00</delivery_time>
         <description><![CDATA[<p>Use this form to onboard a new employee. Provide their details and the equipment and access needed.</p>]]></description>
         <display_price_property>non_zero</display_price_property>
         <entitlement_script/>
-        <flow_designer_flow/>
+        <flow_designer_flow display_value="Employee Onboarding Fulfillment">10fc31bf0f381750fef46ac530d1b241</flow_designer_flow>
         <fulfillment_automation_level>unspecified</fulfillment_automation_level>
         <group/>
         <hide_sp>false</hide_sp>
@@ -69,21 +69,21 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-03 09:24:55</sys_created_on>
         <sys_id>437594b70f301750fef46ac530d1b2a8</sys_id>
-        <sys_mod_count>68</sys_mod_count>
+        <sys_mod_count>69</sys_mod_count>
         <sys_name>New Employee Onboarding</sys_name>
         <sys_package display_value="Employee Onboarding" source="x_2254716_employ_0">c26b7ba30f7cd350fef46ac530d1b2f8</sys_package>
         <sys_policy/>
         <sys_scope display_value="Employee Onboarding">c26b7ba30f7cd350fef46ac530d1b2f8</sys_scope>
         <sys_update_name>sc_cat_item_437594b70f301750fef46ac530d1b2a8</sys_update_name>
-        <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2026-12-03 16:46:18</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-04 05:13:02</sys_updated_on>
         <taxonomy_topic/>
         <template/>
         <template_manager_roles/>
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>68</version>
+        <version>69</version>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>
